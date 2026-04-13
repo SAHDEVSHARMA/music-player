@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
@@ -40,32 +40,32 @@ export default function Home() {
 
   const features = [
     {
-      icon: "🎵",
+      icon: "ðŸŽµ",
       title: "Web Playback",
       description: "Play music directly in your browser with full controls"
     },
     {
-      icon: "🔥",
+      icon: "ðŸ”¥",
       title: "Top Tracks",
       description: "Discover your most listened to songs and artists"
     },
     {
-      icon: "🎼",
+      icon: "ðŸŽ¼",
       title: "Lyrics",
       description: "Read along with synchronized lyrics from Genius"
     },
     {
-      icon: "🎶",
+      icon: "ðŸŽ¶",
       title: "Similar Music",
       description: "Find new songs based on your favorites"
     }
   ];
 
   return (
-    <main className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-emerald-950 text-slate-100 overflow-hidden">
+    <main className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-slate-100 overflow-hidden">
       {/* Animated Background Elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-emerald-500/10 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-violet-500/10 rounded-full blur-3xl animate-pulse"></div>
         <div className="absolute bottom-20 right-10 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl animate-pulse delay-1000"></div>
       </div>
 
@@ -78,16 +78,16 @@ export default function Home() {
             className="flex items-center justify-between"
           >
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-xl flex items-center justify-center text-2xl">
-                🎵
+              <div className="w-10 h-10 bg-gradient-to-br from-violet-500 to-violet-600 rounded-xl flex items-center justify-center text-2xl">
+                ðŸŽµ
               </div>
-              <span className="text-xl font-bold bg-gradient-to-r from-emerald-400 to-emerald-200 bg-clip-text text-transparent">
+              <span className="text-xl font-bold bg-gradient-to-r from-violet-400 to-violet-200 bg-clip-text text-transparent">
                 Smart Music Explorer
               </span>
             </div>
             {health && (
               <div className="flex items-center gap-2 text-xs">
-                <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></div>
+                <div className="w-2 h-2 bg-violet-500 rounded-full animate-pulse"></div>
                 <span className="text-slate-400">Live</span>
               </div>
             )}
@@ -110,7 +110,7 @@ export default function Home() {
             >
               Your Music,
               <br />
-              <span className="bg-gradient-to-r from-emerald-400 via-green-400 to-teal-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-violet-400 via-fuchsia-400 to-pink-400 bg-clip-text text-transparent">
                 Reimagined
               </span>
             </motion.h1>
@@ -133,7 +133,7 @@ export default function Home() {
             >
               <button
                 onClick={handleStartExplorer}
-                className="group relative w-full sm:w-auto min-w-[200px] px-6 py-3.5 bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-400 hover:to-emerald-500 rounded-xl font-semibold text-sm sm:text-base transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-emerald-500/50"
+                className="group relative w-full sm:w-auto min-w-[200px] px-6 py-3.5 bg-gradient-to-r from-violet-500 to-violet-600 hover:from-violet-400 hover:to-violet-500 rounded-xl font-semibold text-sm sm:text-base transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-violet-500/50"
               >
                 <span className="flex items-center justify-center gap-2.5">
                   <svg className="w-5 h-5 sm:w-6 sm:h-6" fill="currentColor" viewBox="0 0 24 24">
@@ -161,7 +161,7 @@ export default function Home() {
                 transition={{ delay: 0.5 }}
                 className="text-sm text-slate-500"
               >
-                ✨ Requires Spotify Premium for playback features
+                âœ¨ Requires Spotify Premium for playback features
               </motion.p>
             )}
           </motion.div>
@@ -178,7 +178,7 @@ export default function Home() {
           >
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-12 px-4">
               Everything You Need to{" "}
-              <span className="bg-gradient-to-r from-emerald-400 to-teal-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-violet-400 to-pink-400 bg-clip-text text-transparent">
                 Explore Music
               </span>
             </h2>
@@ -192,7 +192,7 @@ export default function Home() {
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
                   whileHover={{ scale: 1.03, y: -4 }}
-                  className="group bg-slate-900/50 backdrop-blur-sm border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all duration-300 hover:shadow-lg hover:shadow-emerald-500/10"
+                  className="group bg-slate-900/50 backdrop-blur-sm border border-slate-800 rounded-xl p-5 hover:border-violet-500/50 transition-all duration-300 hover:shadow-lg hover:shadow-violet-500/10"
                 >
                   <div className="text-4xl sm:text-5xl mb-3 transform group-hover:scale-110 transition-transform duration-300">
                     {feature.icon}
@@ -219,7 +219,7 @@ export default function Home() {
           >
             <div className="grid grid-cols-3 gap-3 sm:gap-6">
               <div>
-                <div className="text-xl sm:text-3xl md:text-4xl font-bold bg-gradient-to-r from-emerald-400 to-teal-400 bg-clip-text text-transparent mb-1.5">
+                <div className="text-xl sm:text-3xl md:text-4xl font-bold bg-gradient-to-r from-violet-400 to-pink-400 bg-clip-text text-transparent mb-1.5">
                   100%
                 </div>
                 <div className="text-[10px] sm:text-xs md:text-sm text-slate-400">Free & Open Source</div>
@@ -232,7 +232,7 @@ export default function Home() {
               </div>
               <div>
                 <div className="text-xl sm:text-3xl md:text-4xl font-bold bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent mb-1.5">
-                  ∞
+                  âˆž
                 </div>
                 <div className="text-[10px] sm:text-xs md:text-sm text-slate-400">Songs to Explore</div>
               </div>
@@ -242,9 +242,9 @@ export default function Home() {
               onClick={handleStartExplorer}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="mt-5 sm:mt-6 px-6 py-2.5 bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-400 hover:to-emerald-500 rounded-xl font-semibold transition-all duration-300 shadow-lg text-sm"
+              className="mt-5 sm:mt-6 px-6 py-2.5 bg-gradient-to-r from-violet-500 to-violet-600 hover:from-violet-400 hover:to-violet-500 rounded-xl font-semibold transition-all duration-300 shadow-lg text-sm"
             >
-              Get Started Now →
+              Get Started Now â†’
             </motion.button>
           </motion.div>
         </section>
@@ -252,7 +252,7 @@ export default function Home() {
         {/* Footer */}
         <footer className="container mx-auto px-6 py-8 border-t border-slate-800 flex justify-between items-center">
           <div className="text-center text-slate-500 text-sm">
-            <p>Built with ❤️ using Next.js, Express, and Spotify API</p>      
+            <p>Built with â¤ï¸ using Next.js, Express, and Spotify API</p>      
           </div>
           {user && (
             <button 
@@ -271,3 +271,4 @@ export default function Home() {
     </main>
   );
 }
+

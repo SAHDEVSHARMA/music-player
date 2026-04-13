@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
@@ -39,7 +39,7 @@ export default function RegisterPage() {
     <div className="flex h-screen w-full items-center justify-center bg-black">
       <div className="w-full max-w-md p-8 bg-zinc-900 rounded-3xl border border-white/10 shadow-2xl">
         <div className="text-center mb-10">
-          <h1 className="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-500 mb-2">
+          <h1 className="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-fuchsia-400 to-violet-500 mb-2">
             Create Account
           </h1>
           <p className="text-zinc-400">Join the Music Explorer</p>
@@ -56,7 +56,7 @@ export default function RegisterPage() {
               suppressHydrationWarning
               value={username}
               onChange={(e) => setUsername(e.target.value)}
-              className="w-full px-4 py-3 bg-black/50 border border-white/5 rounded-xl text-white focus:outline-none focus:border-green-500 focus:ring-1 focus:ring-green-500 transition-colors"
+              className="w-full px-4 py-3 bg-black/50 border border-white/5 rounded-xl text-white focus:outline-none focus:border-fuchsia-500 focus:ring-1 focus:ring-fuchsia-500 transition-colors"
               placeholder="Pick a username"
             />
           </div>
@@ -68,8 +68,8 @@ export default function RegisterPage() {
               suppressHydrationWarning
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full px-4 py-3 bg-black/50 border border-white/5 rounded-xl text-white focus:outline-none focus:border-green-500 focus:ring-1 focus:ring-green-500 transition-colors"
-              placeholder="••••••••"
+              className="w-full px-4 py-3 bg-black/50 border border-white/5 rounded-xl text-white focus:outline-none focus:border-fuchsia-500 focus:ring-1 focus:ring-fuchsia-500 transition-colors"
+              placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢"
             />
           </div>
           
@@ -77,7 +77,7 @@ export default function RegisterPage() {
             type="submit"
             disabled={loading}
             suppressHydrationWarning
-            className="w-full py-4 text-black bg-gradient-to-r from-green-400 to-emerald-500 hover:from-green-300 hover:to-emerald-400 font-bold rounded-xl shadow-lg hover:scale-[1.02] transition-all disabled:opacity-50 disabled:hover:scale-100 mt-4"
+            className="w-full py-4 text-black bg-gradient-to-r from-fuchsia-400 to-violet-500 hover:from-fuchsia-300 hover:to-violet-400 font-bold rounded-xl shadow-lg hover:scale-[1.02] transition-all disabled:opacity-50 disabled:hover:scale-100 mt-4"
           >
             {loading ? "Creating..." : "Sign Up"}
           </button>
@@ -85,7 +85,7 @@ export default function RegisterPage() {
 
         <p className="text-center text-zinc-500 mt-8 text-sm">
           Already have an account?{" "}
-          <a href="/login" className="text-green-400 hover:text-green-300 font-semibold hover:underline">
+          <a href="/login" className="text-fuchsia-400 hover:text-fuchsia-300 font-semibold hover:underline">
             Login here
           </a>
         </p>

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
@@ -42,7 +42,7 @@ export default function LoginPage() {
     <div className="flex h-screen w-full items-center justify-center bg-black">
       <div className="w-full max-w-md p-8 bg-zinc-900 rounded-3xl border border-white/10 shadow-2xl">
         <div className="text-center mb-10">
-          <h1 className="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-500 mb-2">
+          <h1 className="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-fuchsia-400 to-violet-500 mb-2">
             Welcome Back
           </h1>
           <p className="text-zinc-400">Login to access your music</p>
@@ -59,7 +59,7 @@ export default function LoginPage() {
               suppressHydrationWarning
               value={username}
               onChange={(e) => setUsername(e.target.value)}
-              className="w-full px-4 py-3 bg-black/50 border border-white/5 rounded-xl text-white focus:outline-none focus:border-green-500 focus:ring-1 focus:ring-green-500 transition-colors"
+              className="w-full px-4 py-3 bg-black/50 border border-white/5 rounded-xl text-white focus:outline-none focus:border-fuchsia-500 focus:ring-1 focus:ring-fuchsia-500 transition-colors"
               placeholder="Username"
             />
           </div>
@@ -71,8 +71,8 @@ export default function LoginPage() {
               suppressHydrationWarning
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full px-4 py-3 bg-black/50 border border-white/5 rounded-xl text-white focus:outline-none focus:border-green-500 focus:ring-1 focus:ring-green-500 transition-colors"
-              placeholder="••••••••"
+              className="w-full px-4 py-3 bg-black/50 border border-white/5 rounded-xl text-white focus:outline-none focus:border-fuchsia-500 focus:ring-1 focus:ring-fuchsia-500 transition-colors"
+              placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢"
             />
           </div>
           
@@ -80,7 +80,7 @@ export default function LoginPage() {
             type="submit"
             disabled={loading}
             suppressHydrationWarning
-            className="w-full py-4 text-black bg-gradient-to-r from-green-400 to-emerald-500 hover:from-green-300 hover:to-emerald-400 font-bold rounded-xl shadow-lg hover:scale-[1.02] transition-all disabled:opacity-50 disabled:hover:scale-100 mt-4"
+            className="w-full py-4 text-black bg-gradient-to-r from-fuchsia-400 to-violet-500 hover:from-fuchsia-300 hover:to-violet-400 font-bold rounded-xl shadow-lg hover:scale-[1.02] transition-all disabled:opacity-50 disabled:hover:scale-100 mt-4"
           >
             {loading ? "Authenticating..." : "Login"}
           </button>
@@ -88,7 +88,7 @@ export default function LoginPage() {
 
         <p className="text-center text-zinc-500 mt-8 text-sm">
           Don't have an account?{" "}
-          <a href="/register" className="text-emerald-400 hover:text-emerald-300 font-semibold hover:underline">
+          <a href="/register" className="text-violet-400 hover:text-violet-300 font-semibold hover:underline">
             Register here
           </a>
         </p>

@@ -93,11 +93,11 @@ export default function AppPage() {
     <div className="flex h-screen bg-black text-slate-100 font-sans overflow-hidden">
       {/* Sidebar */}
       <div className="w-64 bg-zinc-950 border-r border-zinc-900 p-6 flex flex-col z-10">
-        <h1 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-green-500 mb-10">
+        <h1 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-fuchsia-500 mb-10">
           Music Explorer
         </h1>
         <nav className="flex-1 space-y-4">
-          <button className="flex items-center gap-3 text-emerald-400 font-semibold transition-colors">
+          <button className="flex items-center gap-3 text-violet-400 font-semibold transition-colors">
             <span>🎵</span> All Local Songs
           </button>
           <a href="/upload" className="flex items-center gap-3 text-slate-400 hover:text-white transition-colors">
@@ -123,7 +123,7 @@ export default function AppPage() {
       {/* Main Panel */}
       <div className="flex-1 flex flex-col min-w-0 relative">
         {/* Background gradient effect */}
-        <div className="absolute top-0 left-0 right-0 h-64 bg-gradient-to-b from-emerald-900/20 to-black pointer-events-none" />
+        <div className="absolute top-0 left-0 right-0 h-64 bg-gradient-to-b from-indigo-900/20 to-black pointer-events-none" />
 
         <div className="flex-1 overflow-y-auto p-8 pb-32 relative z-10">
           <h2 className="text-3xl font-bold mb-2">Your Local Library</h2>
@@ -152,18 +152,18 @@ export default function AppPage() {
                       key={track.track_id}
                       onClick={() => handlePlayPause(track)}
                       className={`grid grid-cols-[auto_1fr_1fr_auto] gap-4 px-6 py-4 items-center transition-all duration-200 ${
-                        isActive ? "bg-emerald-500/10 text-emerald-400" : canPlay ? "hover:bg-zinc-800/50 cursor-pointer" : "opacity-50 cursor-not-allowed"
+                        isActive ? "bg-violet-500/10 text-violet-400" : canPlay ? "hover:bg-zinc-800/50 cursor-pointer" : "opacity-50 cursor-not-allowed"
                       }`}
                     >
                       <div className="w-8 text-zinc-500 text-sm">
                         {isActive && isPlaying ? (
-                           <div className="w-4 h-4 text-emerald-400 flex items-center justify-center">▶</div>
+                           <div className="w-4 h-4 text-violet-400 flex items-center justify-center">▶</div>
                         ) : (
                           idx + 1
                         )}
                       </div>
                       <div>
-                        <div className={`font-semibold ${isActive ? "text-emerald-400" : "text-white"}`}>
+                        <div className={`font-semibold ${isActive ? "text-violet-400" : "text-white"}`}>
                           {track.song_title}
                         </div>
                         <div className="text-xs text-zinc-500">{track.genre_name || "Unknown Genre"}</div>
@@ -183,7 +183,7 @@ export default function AppPage() {
           <div className="absolute bottom-0 left-0 right-0 h-24 bg-zinc-950 border-t border-zinc-900 px-6 flex items-center justify-between z-50">
             {/* Track Info */}
             <div className="flex items-center w-1/3">
-              <div className="w-14 h-14 bg-gradient-to-br from-emerald-500 to-green-600 rounded-md flex items-center justify-center text-2xl mr-4 shadow-lg">
+              <div className="w-14 h-14 bg-gradient-to-br from-violet-500 to-fuchsia-600 rounded-md flex items-center justify-center text-2xl mr-4 shadow-lg">
                 🎵
               </div>
               <div className="min-w-0">
@@ -216,8 +216,8 @@ export default function AppPage() {
 
             {/* Extra Controls */}
             <div className="w-1/3 flex justify-end">
-              <div className="text-xs text-emerald-500/80 border border-emerald-500/20 bg-emerald-500/10 px-3 py-1.5 rounded-full font-medium flex items-center gap-2">
-                <div className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></div>
+              <div className="text-xs text-violet-500/80 border border-violet-500/20 bg-violet-500/10 px-3 py-1.5 rounded-full font-medium flex items-center gap-2">
+                <div className="w-1.5 h-1.5 rounded-full bg-violet-500 animate-pulse"></div>
                 Local Database
               </div>
             </div>
@@ -227,3 +227,4 @@ export default function AppPage() {
     </div>
   );
 }
+
